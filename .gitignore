@@ -1,0 +1,12 @@
+# 生成的测试镜像（可由 make_image.py 重新生成）
+*.img
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Word 临时文件
+~$*.docx
